@@ -1,0 +1,6 @@
+{
+  "name": "SaringDulu",
+  "description": "Pendeteksi hoaks berbasis AI untuk masyarakat Indonesia. Cek klaim provokatif, berita berantai, link, dan screenshot sebelum diteruskan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
